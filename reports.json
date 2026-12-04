@@ -1,5 +1,17 @@
 [
   {
+    "run_id": "903ef09e-a72a-4887-a897-e36bb4bdafec",
+    "started_at": "2026-12-04T19:59:32.721892+00:00",
+    "finished_at": "2026-12-04T20:17:50.067043+00:00",
+    "status": "concluida",
+    "resultado": "com_falhas",
+    "total_checks": 224,
+    "total_passou": 204,
+    "total_falhou": 16,
+    "total_erro": 4,
+    "report_url": "reports/2026-12-04T19-59-32.html"
+  },
+  {
     "run_id": "5799bfe9-7116-4211-860e-ee17aa3d732a",
     "started_at": "2026-12-03T14:00:15.589293+00:00",
     "finished_at": "2026-12-03T14:21:51.299837+00:00",
