@@ -3,56 +3,56 @@
     {
       "check_id": "failed_requests",
       "check_name": "Requisições de rede com falha",
-      "fail_count": 160,
-      "last_seen": "2026-12-12"
+      "fail_count": 164,
+      "last_seen": "2026-12-15"
     },
     {
       "check_id": "console_errors",
       "check_name": "Erros de JavaScript no console",
-      "fail_count": 141,
-      "last_seen": "2026-12-12"
+      "fail_count": 148,
+      "last_seen": "2026-12-15"
     },
     {
       "check_id": "f10_account_login_step_0",
       "check_name": "F10 — Login (render) → Página de login renderiza",
-      "fail_count": 86,
-      "last_seen": "2026-12-12"
+      "fail_count": 82,
+      "last_seen": "2026-12-15"
     },
     {
       "check_id": "f10_account_login_step_1",
       "check_name": "F10 — Login (render) → Botão de submit visível",
-      "fail_count": 86,
-      "last_seen": "2026-12-12"
+      "fail_count": 82,
+      "last_seen": "2026-12-15"
     },
     {
       "check_id": "f10_account_login_step_2",
       "check_name": "F10 — Login (render) → Validação de campo vazio dispara",
-      "fail_count": 86,
-      "last_seen": "2026-12-12"
+      "fail_count": 82,
+      "last_seen": "2026-12-15"
     },
     {
       "check_id": "f11_popup_checkout_block_step_3",
       "check_name": "F11 — Popup não dispara no checkout → Ir para o checkout",
-      "fail_count": 86,
-      "last_seen": "2026-12-12"
+      "fail_count": 82,
+      "last_seen": "2026-12-15"
     },
     {
       "check_id": "f6_checkout_start_step_7",
       "check_name": "F6 — Início de checkout → Clicar em checkout",
-      "fail_count": 86,
-      "last_seen": "2026-12-12"
+      "fail_count": 82,
+      "last_seen": "2026-12-15"
     },
     {
       "check_id": "f6_checkout_start_step_8",
       "check_name": "F6 — Início de checkout → Formulário de checkout renderizado (campo de e-mail)",
-      "fail_count": 86,
-      "last_seen": "2026-12-12"
+      "fail_count": 82,
+      "last_seen": "2026-12-15"
     },
     {
       "check_id": "f1_discovery_pdp_step_5",
       "check_name": "F1 — Descoberta até PDP → PDP exibe imagem do produto",
-      "fail_count": 58,
-      "last_seen": "2026-12-12"
+      "fail_count": 60,
+      "last_seen": "2026-12-15"
     },
     {
       "check_id": "popup_botao_fechar",
@@ -92,24 +92,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-09-14",
-      "run_count": 1,
-      "total_checks": 224,
-      "total_passou": 200,
-      "total_falhou": 18,
-      "total_erro": 6,
-      "pass_rate": 89
-    },
-    {
-      "date": "2026-09-15",
-      "run_count": 1,
-      "total_checks": 224,
-      "total_passou": 213,
-      "total_falhou": 11,
-      "total_erro": 0,
-      "pass_rate": 95
-    },
     {
       "date": "2026-09-16",
       "run_count": 1,
@@ -649,6 +631,15 @@
       "total_falhou": 16,
       "total_erro": 4,
       "pass_rate": 91
+    },
+    {
+      "date": "2026-12-15",
+      "run_count": 1,
+      "total_checks": 224,
+      "total_passou": 194,
+      "total_falhou": 26,
+      "total_erro": 4,
+      "pass_rate": 87
     }
   ],
   "highlights": {
