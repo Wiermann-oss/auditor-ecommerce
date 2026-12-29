@@ -3,62 +3,62 @@
     {
       "check_id": "failed_requests",
       "check_name": "Requisições de rede com falha",
-      "fail_count": 189,
-      "last_seen": "2026-12-28"
+      "fail_count": 194,
+      "last_seen": "2026-12-29"
     },
     {
       "check_id": "console_errors",
       "check_name": "Erros de JavaScript no console",
-      "fail_count": 174,
-      "last_seen": "2026-12-28"
+      "fail_count": 178,
+      "last_seen": "2026-12-29"
     },
     {
       "check_id": "f10_account_login_step_0",
       "check_name": "F10 — Login (render) → Página de login renderiza",
       "fail_count": 84,
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-29"
     },
     {
       "check_id": "f10_account_login_step_1",
       "check_name": "F10 — Login (render) → Botão de submit visível",
       "fail_count": 84,
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-29"
     },
     {
       "check_id": "f10_account_login_step_2",
       "check_name": "F10 — Login (render) → Validação de campo vazio dispara",
       "fail_count": 84,
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-29"
     },
     {
       "check_id": "f6_checkout_start_step_7",
       "check_name": "F6 — Início de checkout → Clicar em checkout",
       "fail_count": 84,
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-29"
     },
     {
       "check_id": "f6_checkout_start_step_8",
       "check_name": "F6 — Início de checkout → Formulário de checkout renderizado (campo de e-mail)",
       "fail_count": 84,
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-29"
     },
     {
       "check_id": "f11_popup_checkout_block_step_3",
       "check_name": "F11 — Popup não dispara no checkout → Ir para o checkout",
       "fail_count": 83,
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-29"
     },
     {
       "check_id": "f1_discovery_pdp_step_5",
       "check_name": "F1 — Descoberta até PDP → PDP exibe imagem do produto",
-      "fail_count": 80,
-      "last_seen": "2026-12-28"
+      "fail_count": 82,
+      "last_seen": "2026-12-29"
     },
     {
       "check_id": "f6_checkout_start_step_6",
       "check_name": "F6 — Início de checkout → Botão de checkout visível",
-      "fail_count": 61,
-      "last_seen": "2026-12-28"
+      "fail_count": 63,
+      "last_seen": "2026-12-29"
     },
     {
       "check_id": "popup_botao_fechar",
@@ -92,15 +92,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-09-29",
-      "run_count": 1,
-      "total_checks": 224,
-      "total_passou": 205,
-      "total_falhou": 19,
-      "total_erro": 0,
-      "pass_rate": 92
-    },
     {
       "date": "2026-09-30",
       "run_count": 1,
@@ -640,6 +631,15 @@
       "total_falhou": 26,
       "total_erro": 4,
       "pass_rate": 87
+    },
+    {
+      "date": "2026-12-29",
+      "run_count": 1,
+      "total_checks": 224,
+      "total_passou": 193,
+      "total_falhou": 27,
+      "total_erro": 4,
+      "pass_rate": 86
     }
   ],
   "highlights": {
